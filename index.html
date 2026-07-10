@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>For My Love ❤️</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+
+</head>
+
+<body>
+
+<!-- Background Decorations -->
+
+<div id="petals"></div>
+<div id="hearts"></div>
+
+<!-- Envelope Screen -->
+
+<div class="screen" id="envelopeScreen">
+
+    <div class="title">
+
+        <h1>💌 A Letter For You 💌</h1>
+
+        <p>Click the envelope...</p>
+
+    </div>
+
+    <div class="envelope" id="envelope">
+
+        <div class="back"></div>
+
+        <div class="letter-preview">
+
+            ❤️
+
+        </div>
+
+        <div class="flap"></div>
+
+    </div>
+
+</div>
+
+<!-- Love Letter -->
+
+<div class="screen hidden" id="letterScreen">
+
+    <div class="love-letter">
+
+        <h1>I'm Sorry ❤️</h1>
+
+        <p>
+
+            My love,
+
+            <br><br>
+
+            I'm truly sorry for hurting you.
+
+            You are the most precious person in my life and I regret every moment that made you sad.
+
+            <br><br>
+
+            I know words alone cannot fix everything, but I hope this little website shows how much I care.
+
+            <br><br>
+
+            Bana na nai aata but hm aapke liye sikha hai because I never want you to feel that you are unloved.
+
+            <br><br>
+
+            You mean the world to me.
+
+            Hm nai bolta hai yeh sab...
+
+            But you are my everything.
+
+            <br><br>
+
+            I Love You A Lot.
+
+            <br><br>
+
+            From today onward I'll try my best to show you how much I love you instead of keeping everything inside.
+
+            <br><br>
+
+            Thank you for staying with me.
+
+            Thank you for loving me.
+
+            Thank you for being my home.
+
+            <br><br>
+
+            I'm sorry...
+
+            And I Love You Mra Bacha Mra jaan ka tokra YAGER ji
+
+            <br><br>
+
+            ❤️
+
+            I LOVE YOU BABY
+
+            ❤️
+
+        </p>
+
+        <button id="loveBtn">
+
+            ❤️ I LOVE YOU ❤️
+
+        </button>
+
+    </div>
+
+</div>
+
+<!-- Surprise -->
+
+<div id="surprise" class="hidden">
+
+    <h1>
+
+        ❤️
+
+        I LOVE YOU
+
+        ❤️
+
+    </h1>
+
+</div>
+
+<!-- Music -->
+
+<audio id="music" loop>
+
+    <source src="{{ url_for('static', filename='music.mp3') }}" type="audio/mpeg">
+
+</audio>
+
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+
+</html>
